@@ -429,11 +429,11 @@ func _filter_prop_dictionary(prop_dict: Dictionary) -> Dictionary:
 
 
 func _set(property, val):
-	pass
+	return false
 
 
 func _get(property):
-	pass
+	return false
 
 
 # Default functionality for _get_property_list():
